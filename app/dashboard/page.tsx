@@ -17,9 +17,14 @@ export default async function DashboardPage() {
       ) : (
         <ul className="space-y-3">
           {links.map((link) => (
-            <li key={link.id} className="border rounded-lg p-4 flex items-start gap-3">
+            <li
+              key={link.id}
+              className="border rounded-lg p-4 flex items-start gap-3"
+            >
               <div className="flex-1 min-w-0">
-                <p className="font-mono text-sm text-muted-foreground">/{link.slug}</p>
+                <p className="font-mono text-sm text-muted-foreground">
+                  /{link.slug}
+                </p>
                 <a
                   href={link.url}
                   target="_blank"

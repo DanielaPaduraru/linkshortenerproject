@@ -71,8 +71,8 @@ import { SignInButton, SignUpButton } from "@clerk/nextjs";
 ```ts
 import { auth, currentUser } from "@clerk/nextjs/server";
 
-const { userId } = await auth();          // lightweight — just the ID
-const user = await currentUser();         // full profile when needed
+const { userId } = await auth(); // lightweight — just the ID
+const user = await currentUser(); // full profile when needed
 ```
 
 ### Reading the current user (Client Components)
@@ -82,7 +82,7 @@ const user = await currentUser();         // full profile when needed
 import { useAuth, useUser } from "@clerk/nextjs";
 
 const { userId, isSignedIn } = useAuth(); // lightweight
-const { user } = useUser();               // full profile
+const { user } = useUser(); // full profile
 ```
 
 ## `ClerkProvider` placement
@@ -91,9 +91,9 @@ const { user } = useUser();               // full profile
 
 ## Environment variables
 
-| Variable | Purpose |
-|---|---|
+| Variable                            | Purpose               |
+| ----------------------------------- | --------------------- |
 | `NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY` | Client-side Clerk key |
-| `CLERK_SECRET_KEY` | Server-side Clerk key |
+| `CLERK_SECRET_KEY`                  | Server-side Clerk key |
 
 Both must be present in `.env.local`. Never commit these values.

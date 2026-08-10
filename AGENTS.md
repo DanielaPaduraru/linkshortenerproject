@@ -14,7 +14,6 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 
 This is a link shortener application built with Next.js 16 (App Router), React 19, TypeScript, Tailwind CSS v4, Drizzle ORM (Neon/PostgreSQL), Clerk authentication, and shadcn/ui (`base-nova` style with `@base-ui/react` primitives).
 
-
 ## Quick Rules
 
 - Default to **Server Components**. Add `"use client"` only when state, effects, or browser APIs are required.
@@ -24,4 +23,3 @@ This is a link shortener application built with Next.js 16 (App Router), React 1
 - Never interpolate raw SQL — use Drizzle ORM operators.
 - Store Clerk's `userId` string as `text` in the database; never store passwords or PII.
 - Use `@/*` path aliases for all cross-directory imports.
-

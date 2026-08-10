@@ -38,7 +38,9 @@ export function DeleteLinkDialog({ id, slug }: Props) {
   return (
     <Dialog open={open} onOpenChange={setOpen}>
       <DialogTrigger
-        render={<Button variant="ghost" size="icon-sm" aria-label="Delete link" />}
+        render={
+          <Button variant="ghost" size="icon-sm" aria-label="Delete link" />
+        }
       >
         <Trash2Icon className="text-destructive" />
       </DialogTrigger>
@@ -47,14 +49,24 @@ export function DeleteLinkDialog({ id, slug }: Props) {
           <DialogTitle>Delete Link</DialogTitle>
         </DialogHeader>
         <p className="text-sm text-muted-foreground">
-          Are you sure you want to delete <span className="font-mono font-medium text-foreground">/{slug}</span>? This action cannot be undone.
+          Are you sure you want to delete{" "}
+          <span className="font-mono font-medium text-foreground">/{slug}</span>
+          ? This action cannot be undone.
         </p>
         {error && <p className="text-sm text-destructive">{error}</p>}
         <DialogFooter className="gap-2">
-          <Button variant="outline" onClick={() => setOpen(false)} disabled={isPending}>
+          <Button
+            variant="outline"
+            onClick={() => setOpen(false)}
+            disabled={isPending}
+          >
             Cancel
           </Button>
-          <Button variant="destructive" onClick={handleConfirm} disabled={isPending}>
+          <Button
+            variant="destructive"
+            onClick={handleConfirm}
+            disabled={isPending}
+          >
             {isPending ? "Deleting…" : "Delete"}
           </Button>
         </DialogFooter>

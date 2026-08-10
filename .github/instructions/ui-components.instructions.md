@@ -1,6 +1,7 @@
 ---
 description: Read this before creating or modifying UI components in the project.
 ---
+
 # UI Components
 
 All UI elements in this app are built exclusively with **shadcn/ui**. Never create custom components from scratch — always use or extend shadcn/ui components.
@@ -44,5 +45,5 @@ export function MyButton({ children }: { children: React.ReactNode }) {
 
 // ✅ Always use the shadcn/ui component
 import { Button } from "@/components/ui/button";
-<Button variant="default">Click me</Button>
+<Button variant="default">Click me</Button>;
 ```

@@ -2,9 +2,7 @@
   "version": "8",
   "dialect": "postgres",
   "id": "676d2e07-d123-4c39-a9e5-2f029500910a",
-  "prevIds": [
-    "00000000-0000-0000-0000-000000000000"
-  ],
+  "prevIds": ["00000000-0000-0000-0000-000000000000"],
   "ddl": [
     {
       "isRlsEnabled": false,
@@ -100,9 +98,7 @@
       "table": "links"
     },
     {
-      "columns": [
-        "id"
-      ],
+      "columns": ["id"],
       "nameExplicit": false,
       "name": "links_pkey",
       "schema": "public",
@@ -111,9 +107,7 @@
     },
     {
       "nameExplicit": false,
-      "columns": [
-        "slug"
-      ],
+      "columns": ["slug"],
       "nullsNotDistinct": false,
       "name": "links_slug_key",
       "schema": "public",

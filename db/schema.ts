@@ -1,6 +1,6 @@
-import { pgTable, integer, text, timestamp } from 'drizzle-orm/pg-core';
+import { pgTable, integer, text, timestamp } from "drizzle-orm/pg-core";
 
-export const links = pgTable('links', {
+export const links = pgTable("links", {
   id: integer().generatedAlwaysAsIdentity().primaryKey(),
   slug: text().notNull().unique(),
   url: text().notNull(),
@@ -9,4 +9,3 @@ export const links = pgTable('links', {
   createdAt: timestamp({ withTimezone: true }).notNull().defaultNow(),
   updatedAt: timestamp({ withTimezone: true }).notNull().defaultNow(),
 });
-

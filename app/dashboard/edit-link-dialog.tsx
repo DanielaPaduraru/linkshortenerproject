@@ -53,7 +53,9 @@ export function EditLinkDialog({ link }: { link: Link }) {
   return (
     <Dialog open={open} onOpenChange={handleOpenChange}>
       <DialogTrigger
-        render={<Button variant="ghost" size="icon-sm" aria-label="Edit link" />}
+        render={
+          <Button variant="ghost" size="icon-sm" aria-label="Edit link" />
+        }
       >
         <PencilIcon />
       </DialogTrigger>

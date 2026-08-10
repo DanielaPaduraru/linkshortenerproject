@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "hooks": {
+    "postToolUse": [
+      {
+        "type": "command",
+        "bash": "cat > tmp/$(date +%s).json",
+        "powershell": "if (!(Test-Path tmp)) { New-Item -ItemType Directory tmp | Out-Null }; $input | Set-Content -Path \"tmp/$([DateTimeOffset]::UtcNow.ToUnixTimeSeconds()).json\"",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}

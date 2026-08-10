@@ -7,10 +7,18 @@ export async function getUserLinks() {
   const { userId } = await auth();
   if (!userId) return [];
 
-  return db.select().from(links).where(eq(links.userId, userId)).orderBy(desc(links.updatedAt));
+  return db
+    .select()
+    .from(links)
+    .where(eq(links.userId, userId))
+    .orderBy(desc(links.updatedAt));
 }
 
-export async function createLinkRecord(data: { userId: string; url: string; slug: string }) {
+export async function createLinkRecord(data: {
+  userId: string;
+  url: string;
+  slug: string;
+}) {
   const [link] = await db.insert(links).values(data).returning();
   return link;
 }

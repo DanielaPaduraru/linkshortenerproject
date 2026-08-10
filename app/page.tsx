@@ -2,25 +2,34 @@ import { auth } from "@clerk/nextjs/server";
 import { SignInButton, SignUpButton } from "@clerk/nextjs";
 import { redirect } from "next/navigation";
 import { Button } from "@/components/ui/button";
-import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
+import {
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle,
+  CardDescription,
+} from "@/components/ui/card";
 import { Badge } from "@/components/ui/badge";
-import { LinkIcon, BarChart2Icon, ShieldCheckIcon, ZapIcon, GlobeIcon, CopyIcon } from "lucide-react";
+import {
+  LinkIcon,
+  ShieldCheckIcon,
+  ZapIcon,
+  GlobeIcon,
+  CopyIcon,
+} from "lucide-react";
 
 const features = [
   {
     icon: LinkIcon,
     title: "Shorten Any URL",
-    description: "Turn long, unwieldy URLs into clean, shareable short links in seconds.",
-  },
-  {
-    icon: BarChart2Icon,
-    title: "Track Clicks",
-    description: "Get real-time analytics on how many times your links are clicked.",
+    description:
+      "Turn long, unwieldy URLs into clean, shareable short links in seconds.",
   },
   {
     icon: ShieldCheckIcon,
     title: "Secure & Reliable",
-    description: "Your links are hosted on a fast, reliable infrastructure you can trust.",
+    description:
+      "Your links are hosted on a fast, reliable infrastructure you can trust.",
   },
   {
     icon: ZapIcon,
@@ -47,16 +56,18 @@ export default async function Home() {
     <main className="flex flex-1 flex-col">
       {/* Hero */}
       <section className="flex flex-1 flex-col items-center justify-center gap-6 px-4 py-24 text-center">
-        <Badge variant="secondary" className="text-xs uppercase tracking-widest">
+        <Badge
+          variant="secondary"
+          className="text-xs uppercase tracking-widest"
+        >
           Free to use
         </Badge>
         <h1 className="max-w-2xl text-4xl font-bold tracking-tight sm:text-6xl">
-          Short links,{" "}
-          <span className="text-muted-foreground">big impact</span>
+          Short links, <span className="text-muted-foreground">big impact</span>
         </h1>
         <p className="max-w-xl text-lg text-muted-foreground">
-          Create, manage, and track shortened URLs in one place. Share smarter with
-          our fast and simple link shortener.
+          Create, manage, and shorten URLs in one place. Share smarter with our
+          fast and simple link shortener.
         </p>
         <div className="flex flex-wrap items-center justify-center gap-3">
           <SignUpButton mode="modal">
