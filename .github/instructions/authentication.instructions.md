@@ -1,3 +1,7 @@
+---
+description: Read this before implementing or modifying authentication in the project.
+---
+
 # Authentication
 
 All authentication in this app is handled exclusively by **Clerk**. No other auth library, custom session handling, or JWT implementation should ever be introduced.

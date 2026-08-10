@@ -1,3 +1,6 @@
+---
+description: Read this before creating or modifying UI components in the project.
+---
 # UI Components
 
 All UI elements in this app are built exclusively with **shadcn/ui**. Never create custom components from scratch — always use or extend shadcn/ui components.
